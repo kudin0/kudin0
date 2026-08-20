@@ -28,11 +28,10 @@ I care about code that survives production: offline-ish shop networks, device qu
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/kudin0/tasmik">tasmik</a></h3>
-      <p>Final-year project — a React Native (Expo) app for managing Quran recitation sessions between students and lecturers.</p>
+      <h3><a href="https://github.com/kudin0/receipt_kit">receipt_kit</a></h3>
+      <p>Flutter package — thermal-paper POS ticket preview (58mm / 80mm), with tax, service charge, paid stamp, and QR. Includes tests, CI, and a <a href="https://kudin0.github.io/receipt_kit/">live demo</a>.</p>
       <p>
-        Auth, classrooms, session tracking, grading, leave, announcements, and reports.<br>
-        <code>Expo</code> · <code>React Native</code> · <code>Redux Toolkit</code> · <code>Firebase</code>
+        <code>Flutter</code> · <code>Dart</code> · <code>widget tests</code>
       </p>
     </td>
     <td width="50%" valign="top">
@@ -43,6 +42,17 @@ I care about code that survives production: offline-ish shop networks, device qu
         <code>Flutter</code> · <code>Dart</code> · <code>iOS</code> · <code>Android</code> · <code>macOS</code>
       </p>
     </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/kudin0/tasmik">tasmik</a></h3>
+      <p>Final-year project — a React Native (Expo) app for managing Quran recitation sessions between students and lecturers.</p>
+      <p>
+        Auth, classrooms, session tracking, grading, leave, announcements, and reports.<br>
+        <code>Expo</code> · <code>React Native</code> · <code>Redux Toolkit</code> · <code>Firebase</code>
+      </p>
+    </td>
+    <td width="50%" valign="top"></td>
   </tr>
 </table>
 
