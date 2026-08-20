@@ -1,6 +1,6 @@
 # Izzudin Zamri
 
-**Flutter engineer at [JulyTech](https://tunai.io)** — I ship production mobile apps for [TunaiPro](https://apps.apple.com/app/tunaipro/id6470448863), a salon POS used by businesses across Malaysia and Singapore.
+**Flutter and web engineer at [JulyTech](https://tunai.io)** — I ship [TunaiPro](https://apps.apple.com/app/tunaipro/id6470448863) on the shop floor and **Tunai Console** in the browser, the salon POS used by businesses across Malaysia and Singapore.
 
 Most of my day-to-day work lives in private repos. The contribution graph on this profile is the public signal for that.
 
@@ -10,16 +10,13 @@ Most of my day-to-day work lives in private repos. The contribution graph on thi
 
 ## Currently
 
-At **JulyTech (Tunai)** I work on Flutter apps that run a real business: appointments, checkout, staff, inventory, and hardware on the shop floor.
+At **JulyTech (Tunai)** I work across the product: native POS apps **and** the merchant web console.
 
-Recent focus:
+**Tunai Console** *(web)* — Next.js merchant dashboard for owners who run the business from a browser: outlets, staff, members, inventory, transactions, expenses, and reports. App Router, TypeScript, TanStack Query, Auth.js. Server-side API access; tokens stay off the client.
 
-- **TunaiPro / Tunai Biz** — Flutter apps on iOS, Android, and macOS, built on a shared Dart platform
-- **POS hardware** — thermal printers, USB / Bluetooth / network printing, IC readers
-- **Product features** — booking, e-invoicing, reporting, and merchant tools in [Tunai Console](https://tunai.io)
-- **Platform work** — shared packages, printer integrations, and keeping two apps on one codebase
+**TunaiPro / Tunai Biz** *(mobile)* — Flutter apps on iOS, Android, and macOS. Appointments, checkout, hardware on the counter (thermal printers, USB / Bluetooth / network, IC readers), e-invoicing, and a shared Dart platform for two apps.
 
-I care about code that survives production: offline-ish shop networks, device quirks, and releases that actually reach the stores.
+I care about code that survives production: shop networks, device quirks, and dashboards merchants actually use.
 
 ---
 
@@ -38,12 +35,19 @@ I care about code that survives production: offline-ish shop networks, device qu
       <h3>TunaiPro <em>(private)</em></h3>
       <p>Production Flutter POS. Not open source — see the <a href="https://apps.apple.com/app/tunaipro/id6470448863">App Store listing</a> for the shipped product.</p>
       <p>
-        Hardware-connected mobile apps, shared packages, and console tools.<br>
+        Hardware-connected mobile apps and shared packages.<br>
         <code>Flutter</code> · <code>Dart</code> · <code>iOS</code> · <code>Android</code> · <code>macOS</code>
       </p>
     </td>
   </tr>
   <tr>
+    <td width="50%" valign="top">
+      <h3>Tunai Console <em>(private)</em></h3>
+      <p>Production web dashboard for the same POS. Merchants review sales, staff, inventory, expenses, and reports from the browser — Next.js, not a mobile wrap.</p>
+      <p>
+        <code>Next.js</code> · <code>TypeScript</code> · <code>React</code> · <code>TanStack Query</code> · <code>Auth.js</code>
+      </p>
+    </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/kudin0/tasmik">tasmik</a></h3>
       <p>Final-year project — a React Native (Expo) app for managing Quran recitation sessions between students and lecturers.</p>
@@ -52,11 +56,10 @@ I care about code that survives production: offline-ish shop networks, device qu
         <code>Expo</code> · <code>React Native</code> · <code>Redux Toolkit</code> · <code>Firebase</code>
       </p>
     </td>
-    <td width="50%" valign="top"></td>
   </tr>
 </table>
 
-The `linkedin-clone` repo is an older React practice project. Start with **tasmik** and the Tunai work above.
+The `linkedin-clone` repo is an older React practice project. Start with **receipt_kit**, **tasmik**, and the Tunai work above.
 
 ---
 
@@ -65,11 +68,11 @@ The `linkedin-clone` repo is an older React practice project. Start with **tasmi
 | Area | Tools |
 | --- | --- |
 | Mobile | Flutter, Dart, React Native, Expo |
-| App architecture | Feature modules, shared packages, Redux Toolkit |
-| Backend & data | Firebase Auth / Firestore, REST APIs |
+| Web | Next.js (App Router), React, TypeScript |
+| Data & auth | TanStack Query, Auth.js, REST APIs, Firebase |
+| App architecture | Feature modules, shared packages, server-side API clients |
 | Hardware | ESC/POS thermal printers, Bluetooth, USB, network |
-| Web | React, TypeScript, JavaScript |
-| Shipping | App Store / Play, EAS, GitHub |
+| Shipping | App Store / Play, GitHub Actions |
 
 ---
 
@@ -82,4 +85,4 @@ Dean’s List every academic semester. Industrial training and industrial projec
 
 ---
 
-Open to Flutter / mobile roles. The fastest way to reach me is [LinkedIn](https://www.linkedin.com/in/izzudinzamri/).
+Open to Flutter, mobile, and web (Next.js / TypeScript) roles. The fastest way to reach me is [LinkedIn](https://www.linkedin.com/in/izzudinzamri/).
