@@ -12,9 +12,9 @@ Most of my day-to-day work lives in private repos. The contribution graph on thi
 
 At **JulyTech (Tunai)** I work across the product: native POS apps **and** the merchant web console.
 
-**Tunai Console** *(web)* — Next.js merchant dashboard for owners who run the business from a browser: outlets, staff, members, inventory, transactions, expenses, and reports. App Router, TypeScript, TanStack Query, Auth.js. Server-side API access; tokens stay off the client.
-
 **TunaiPro / Tunai Biz** *(mobile)* — Flutter apps on iOS, Android, and macOS. Appointments, checkout, hardware on the counter (thermal printers, USB / Bluetooth / network, IC readers), e-invoicing, and a shared Dart platform for two apps.
+
+**Tunai Console** *(web)* — Next.js merchant dashboard for owners who run the business from a browser: outlets, staff, members, inventory, transactions, expenses, and reports. App Router, TypeScript, TanStack Query, Auth.js. Server-side API access; tokens stay off the client.
 
 I care about code that survives production: shop networks, device quirks, and dashboards merchants actually use.
 
